@@ -27,7 +27,7 @@ This engine was built to overcome the classic memory constraints of complex comb
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Backend Engine:** C++17
 * **Vision & Middleware:** Python 3.x
 * **Libraries:** OpenCV (`cv2`), `numpy`, `kociemba`, `subprocess`
