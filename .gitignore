@@ -1,0 +1,21 @@
+# --- Executables and Binaries ---
+*.exe
+*.out
+*.app
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# --- C++ Compiled Objects & Log Files ---
+*.o
+*.obj
+*.log
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
