@@ -39,8 +39,8 @@ This engine was built to overcome the classic memory constraints of complex comb
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YourUsername/Rubiks-Cube-AI-Solver.git
-cd Rubiks-Cube-AI-Solver
+git clone https://github.com/Rahul-Sai-Indeevar/Rubiks-Cube-Solver.git
+cd Rubiks-Cube-Solver
 ```
 
 ### 2. Compile the C++ Engine
@@ -94,7 +94,7 @@ python manual.py
 
 ---
 
-## Future Improvements
+## Future Improvements to make
 * **Thistlethwaite/Kociemba Integration:** Upgrade the backend to optionally bypass CFOP entirely and calculate absolute mathematically optimal solves (God's Algorithm < 20 moves).
 * **Color Calibration:** Implement dynamic K-Means clustering in Python to automatically adjust HSV thresholds based on the room's ambient lighting.
 * **Full-Stack UI:** Wrap the Python scripts into a FastAPI backend and build a React frontend to host the tool purely on the web.
